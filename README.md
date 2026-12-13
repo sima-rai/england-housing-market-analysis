@@ -167,6 +167,7 @@ Historical market performance should not be interpreted as a prediction of futur
 
 ## Supporting Documentation
 
-- [Technical Documentation](documentation/TECHNICAL_DOCUMENTATION.md) — Analytical methodology, technical implementation and reproducibility.
+- [Technical Documentation](documentation/TECHNICAL_DOCUMENTATION.md) - Analytical methodology, technical implementation and reproducibility.
+- [Analytical Methodology](documentation/ANALYTICAL_METHODOLOGY.md) -  Analytical techniques, statistical reasoning, metric selection and opportunity screening methodology.
 - [Data Preparation Notebook](notebooks/01_data_preparation.ipynb)
 - [Exploratory Data Analysis Notebook](notebooks/02_exploratory_data_analysis.ipynb)
